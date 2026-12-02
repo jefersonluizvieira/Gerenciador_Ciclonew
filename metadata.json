@@ -1,0 +1,6 @@
+{
+  "name": "Barão Pneus - Gestão Industrial",
+  "description": "Sistema de gestão logística e automação de documentos (D.D.R. e Orçamentos) para a Barão Comércio de Pneus e Ecoponto Guaxupé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

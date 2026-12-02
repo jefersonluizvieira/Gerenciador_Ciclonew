@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #064768;
+  --color-primary-container: #2a5f81;
+  --color-secondary: #006492;
+  --color-secondary-container: #48baff;
+  --color-background: #f8f9ff;
+  --color-surface: #ffffff;
+  --color-surface-variant: #d5e3fd;
+  --color-outline: #71787e;
+  --color-on-surface: #0d1c2f;
+  --color-on-surface-variant: #41474d;
+
+  --color-industrial-blue-deep: #2A5F81;
+  --color-automation-azure: #0199DC;
+  --color-success-green: #10B981;
+  --color-alert-orange: #F97316;
+  --color-error-red: #EF4444;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+}
+
+/* Print custom styles for documents */
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  /* Recibo: imprime SOMENTE a área marcada com .print-area, posicionada no topo da página */
+  body * {
+    visibility: hidden;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 6mm !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  /* Cores sólidas (logo, faixas) não devem ser removidas pelo modo de economia de tinta */
+  .print-area,
+  .print-area * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
