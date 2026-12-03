@@ -1,0 +1,37 @@
+Dashboard
+
+Balança / Lançamento (Apenas Lançamentos de Entrada, o peso da balança vem em um ticket impresso separado, do proprio software da balança)
+- Espelho Entrada Ecoponto
+*Gerencie e monitore pesagens de borracha inservível, balança e controle de transporte. (Desnecessário, excluir essa frase)
+*Placa Veiculo - criar uma tabela para veiculos ou frotas, com informações básicas, separando em duas:
+Caminhão / Cavalo (lincada ao campo Placa do Veiculo, modulo Lançamento)
+Carreta ou Caçamba (lincada ao Carreta ou Caçamba, modulo Controle de Saída, Controle de Saídas (Transferências), Nova Transferência de Estoque
+*N° Ticket Entrada, esse campo pode ser fixo, pegando sempre o ID de inserção da tabela, apenas acrescentando a mascará G antes do código ID. A letra G indentifica o munícipio de operação da empresa ou filial.
+*Observação / Motivo, alguma forma de poder editar e acrescentar, pode se criar se preciso alguma tabela que vincule a esse campo. Permissão apenas ao ADM de excluir, editar, inserir, atualizar, demais níveis não.
+* Tipo de Resíduo, alguma forma de poder editar e acrescentar, pode se criar se preciso alguma tabela que vincule a esse campo. Permissão apenas ao ADM de excluir, editar, inserir, atualizar, demais níveis não.
+*Dashboard Lançamentos - Hoje, apenas os lançamentos do dia, desnecessário outros lançamentos
+Quadrante: Viagens, Peso Total, Média Raio, Ultimo Reg., acho interessante ser mensal ou semanal esse resultado, assim, esta um informação confusa.
+
+Controle de Saida
+
+Cadastro
+
+Faturamento (DDR / OS)
+
+Configurações
+- Controle de acesso - (senha + segura admin)
+- Permissões do Perfil - Falha ao gravar no Supabase
+[Permissões] new row violates row-level security policy for table "permissoes_perfil"
+*Matriz de Permissões - Substirtuir a teminologia (Administrador, Balança, Logística), por Nível 1, Nivel 2, Nível 3, sendo comparado:
+Nível 1 - Adminastror Geral
+Nível 2 - Gerente de Logística
+Nível 3 - Operador de Balança
+Detalhe os flags de permissões dos campos:
+	-Lançar Balança / Registro de Carga
+	Lançamento de pesagem e preenchimento da carga de entrada
+	-Editar Registros de Pesagem
+	Modificar dados de entrada ou saída lançados
+Podem ficar abertos para marcar ao nível 2 (Gerente de Logística)
+- Parametros ficais e Tarifas
+*Dados Fiscais do Receptor Ecoponto - aumentar os campos de informações
+*Valores por Tonelada por Município - avaliar se continua, já tem no cadastro
